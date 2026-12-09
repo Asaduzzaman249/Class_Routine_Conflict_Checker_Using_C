@@ -1,0 +1,17 @@
+digraph G { rankdir=LR; nodesep=0.18; ranksep=0.35; dpi=300;
+ node [fontname="DejaVu Sans", fontsize=12, shape=box, style="rounded,filled", fillcolor="#eef3fb", color="#33507a", width=2.6];
+ edge [color="#33507a", fontname="DejaVu Sans", fontsize=11];
+ s [label="Start", shape=oval, fillcolor="#d9ead3", width=0.9];
+ m [label="Show menu,\nread choice\n(validated)", width=1.5];
+ d [label="Choice?", shape=diamond, fillcolor="#fff2cc", width=1.2];
+ a1 [label="1 Add class: validate input,\nwarn if A ∩ B ≠ ∅"];
+ a2 [label="2 View routine (sorted)"];
+ a3 [label="3 Check all pairs: A ∩ B"];
+ a4 [label="4 Free slots: U − (A1 ∪ … ∪ An)"];
+ a5 [label="5 Load / 6 Save / 7 Delete"];
+ e [label="0  End", shape=oval, fillcolor="#f4cccc", width=1.0];
+ s->m->d; d->a1; d->a2; d->a3; d->a4; d->a5; d->e;
+ r [label="back to menu", shape=plaintext, style="", fontsize=11, width=1];
+ {a1 a2 a3 a4 a5} -> r [arrowhead=none, style=dashed];
+ r -> m [style=dashed, constraint=false];
+}

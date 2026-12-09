@@ -1,0 +1,15 @@
+digraph G { rankdir=TB; nodesep=0.3; ranksep=0.2; dpi=300;
+ node [fontname="DejaVu Sans", fontsize=11, shape=box, style="rounded,filled", fillcolor="#eef3fb", color="#33507a"];
+ edge [color="#33507a", fontname="DejaVu Sans", fontsize=10];
+ s [label="Start (n classes stored)", shape=oval, fillcolor="#d9ead3"];
+ i [label="i = 0"]; j [label="j = i + 1"];
+ sd [label="day(i) = day(j) ?", shape=diamond, fillcolor="#fff2cc"];
+ b [label="Build sets A = set(i), B = set(j)\nC = A ∩ B   (minute by minute)"];
+ c [label="|C| > 0 ?", shape=diamond, fillcolor="#fff2cc"];
+ p [label="Print CONFLICT,\ncommon time C, |C| minutes\ntotal = total + 1", fillcolor="#f4cccc"];
+ nj [label="j = j + 1;  j < n ?", shape=diamond, fillcolor="#fff2cc"];
+ ni [label="i = i + 1;  i < n − 1 ?", shape=diamond, fillcolor="#fff2cc"];
+ e [label="Print total (or 'no conflict')", shape=oval, fillcolor="#d9ead3"];
+ s->i->j->sd; sd->b[label="yes"]; sd->nj[label="no"]; b->c; c->p[label="yes"]; c->nj[label="no"]; p->nj;
+ nj->sd[label="yes", constraint=false]; nj->ni[label="no"]; ni->j[label="yes", constraint=false]; ni->e[label="no"];
+}
