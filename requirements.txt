@@ -1,0 +1,8 @@
+# Class Routine Conflict Checker Using C - requirements
+# No external libraries are needed. Only the C standard library is used
+# (stdio.h, string.h, stdlib.h, ctype.h).
+
+C compiler: GCC 4.8 or newer (or MinGW / Code::Blocks / Dev-C++ on Windows)
+C standard: C89 / C99 compatible
+Operating system: Windows, Linux or macOS
+Build command: gcc main.c -o routine
