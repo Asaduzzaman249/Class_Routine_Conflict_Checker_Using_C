@@ -1,0 +1,10 @@
+# Sample class routine used for testing
+# Format: CODE|Course Name|Day(1=Sat 2=Sun 3=Mon 4=Tue 5=Wed 6=Thu 7=Fri)|Start|End
+CSE173|Discrete Mathematics|2|08:00|09:30
+CSE115|Programming Language I|2|09:40|11:10
+MAT120|Calculus I|2|10:30|12:00
+ENG102|English Composition|2|11:20|12:50
+PHY107|Physics I|4|08:00|09:30
+CSE173|Discrete Mathematics|4|08:00|09:30
+CSE115L|Programming Lab|4|09:30|12:30
+MAT120|Calculus I|4|12:00|13:30
